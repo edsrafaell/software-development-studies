@@ -1,15 +1,3 @@
-
-/*
-========================================================
-ATIVIDADE DE POO — TRATAMENTO DE EXCEÇÕES EM TYPESCRIPT
-QUESTÕES 1 A 12 + ATIVIDADE EXTRA
-========================================================
-*/
-
-// ======================================================
-// CLASSE DE EXCEÇÃO PERSONALIZADA
-// ======================================================
-
 class AplicacaoError extends Error {
     constructor(mensagem: string) {
         super(mensagem);
