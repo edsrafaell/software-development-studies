@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<architect-project version="1.0" appversion="1.0.9">
+ <project-name>PROVA-DER</project-name>
+ <print-settings numCopies="1" zoom="1.0" pageNumbersPrinted="true" orientation="1" paperWidth="612.0" paperHeight="792.0" leftBorder="50.0" rightBorder="50.0" topBorder="50.0" bottomBorder="50.0" />
+ <project-data-sources>
+  <data-source id="DS0">
+   <property key="Logical" value="PlayPen Database" />
+  </data-source>
+ </project-data-sources>
+ <source-databases>
+ </source-databases>
+ <target-database id="ppdb" dbcs-ref="DS0">
+  <table id="TAB1" populated="true" UUID="3e0fbc80-f5d4-4f0b-8027-33998929dcc1" name="Departamento" objectType="TABLE" physicalName="Departamento" >
+   <remarks></remarks>
+   <folder id="FOLTAB11" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL2" populated="true" UUID="2cba3c3a-a410-426b-974a-c6698d13cae2" autoIncrement="false" autoIncrementSequenceName="Departamento_Codigo_departamento_seq" defaultValue="" name="codigoDepartamento" nullable="0" physicalName="codigoDepartamento" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL3" populated="true" UUID="0fb07e10-5622-4d5d-8075-9b1ed7ac5b58" autoIncrement="false" autoIncrementSequenceName="Departamento_Nome_seq" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL4" populated="true" UUID="1e687c5c-bd2b-452f-adb0-7eb3e7b99143" autoIncrement="false" autoIncrementSequenceName="Departamento_orcamentoAnual_seq" defaultValue="" name="orcamentoAnual" nullable="0" physicalName="orcamentoAnual" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="8" userDefinedTypeUUID="4fc90970-b2e5-41dd-911c-cc605d87e7a8" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB13" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB12" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB14" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX5" populated="true" UUID="08151ae5-5715-45d0-a1fe-456c47c6588d" clustered="false" name="Departamento_pk" physicalName="Departamento_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC6" populated="true" UUID="038c938e-715f-4efd-8426-b8f9782bfda0" ascendingOrDescending="UNSPECIFIED" column-ref="COL2" name="codigoDepartamento" physicalName="codigoDepartamento" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB7" populated="true" UUID="9bc790be-1b2c-4d2a-af60-0d095dc1a104" name="Colaborador" objectType="TABLE" physicalName="Colaborador" >
+   <remarks></remarks>
+   <folder id="FOLTAB71" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL8" populated="true" UUID="74e64449-5d5e-486a-9422-b21d817af8af" autoIncrement="false" autoIncrementSequenceName="Colaborador_CPF_seq" defaultValue="" name="cpf" nullable="0" physicalName="cpf" precision="11" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL9" populated="true" UUID="1a861162-e088-4d9f-8ae4-f307ef2fc2ff" autoIncrement="false" autoIncrementSequenceName="Departamento_Codigo_departamento_seq" defaultValue="" name="codigoDepartamento" nullable="0" physicalName="codigoDepartamento" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL10" populated="true" UUID="f9824d50-500a-408c-8208-e9034793245d" autoIncrement="false" autoIncrementSequenceName="Colaborador_Nome_seq" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL11" populated="true" UUID="0f40999b-c74c-4700-919b-4d747013d7c2" autoIncrement="false" autoIncrementSequenceName="Colaborador_cargo_seq" defaultValue="" name="cargo" nullable="0" physicalName="cargo" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL12" populated="true" UUID="f67d4740-1b76-484d-9fb3-340c9cd9e376" autoIncrement="false" autoIncrementSequenceName="Colaborador_valorSalarioHora_seq" defaultValue="" name="salarioHora" nullable="0" physicalName="valorSalarioHora" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="8" userDefinedTypeUUID="4fc90970-b2e5-41dd-911c-cc605d87e7a8" >
+     <remarks></remarks>
+    </column>
+    <column id="COL13" populated="true" UUID="39d8617a-9d40-4c5d-9131-bc5a4e7a79eb" autoIncrement="false" autoIncrementSequenceName="Colaborador_CPF_seq" defaultValue="" name="Parent_cpf" nullable="0" physicalName="Parent_cpf" precision="11" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL14" populated="true" UUID="a41f7959-6415-450b-8d16-a04592efed84" autoIncrement="false" autoIncrementSequenceName="Departamento_Codigo_departamento_seq" defaultValue="" name="Parent_codigoDepartamento" nullable="0" physicalName="Parent_codigoDepartamento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB73" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB72" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB74" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX15" populated="true" UUID="fbc2a52e-4a6e-44a5-b016-5dd42735c2e4" clustered="false" name="Colaborador_pk" physicalName="Colaborador_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC16" populated="true" UUID="6c2deadd-7190-4818-a322-c015faec005a" ascendingOrDescending="UNSPECIFIED" column-ref="COL8" name="cpf" physicalName="cpf" />
+     <index-column id="IDC17" populated="true" UUID="8142a091-ffc7-43f3-b73f-6a2cac2de199" ascendingOrDescending="UNSPECIFIED" column-ref="COL9" name="codigoDepartamento" physicalName="codigoDepartamento" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB18" populated="true" UUID="f07c6e7e-9b44-4bf6-913e-891520b0231d" name="Projetos" objectType="TABLE" physicalName="Projetos" >
+   <remarks></remarks>
+   <folder id="FOLTAB181" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL19" populated="true" UUID="390c63fc-d362-4bf4-be16-c4135e3458f2" autoIncrement="false" autoIncrementSequenceName="Projetos_codigoProjeto_seq" defaultValue="" name="codigoProjeto" nullable="0" physicalName="codigoProjeto" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL20" populated="true" UUID="755c4f2a-5c35-439e-8fb4-af239f9e139f" autoIncrement="false" autoIncrementSequenceName="Projetos_titulo_seq" defaultValue="" name="titulo" nullable="0" physicalName="titulo" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL21" populated="true" UUID="bfaf4c30-e032-43f0-b35d-9f47fd2bf3ea" autoIncrement="false" autoIncrementSequenceName="Projetos_valorEstimado_seq" defaultValue="" name="valorEstimado" nullable="0" physicalName="valorEstimado" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="8" userDefinedTypeUUID="4fc90970-b2e5-41dd-911c-cc605d87e7a8" >
+     <remarks></remarks>
+    </column>
+    <column id="COL22" populated="true" UUID="0f6ea7da-5091-476e-8f5b-2287014b8b04" autoIncrement="false" autoIncrementSequenceName="Projetos_dataInicio_seq" defaultValue="" name="dataInicio" nullable="0" physicalName="dataInicio" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL23" populated="true" UUID="4a02be3f-6220-44cb-8057-5198a201e67c" autoIncrement="false" autoIncrementSequenceName="Projetos_dataFinal_seq" defaultValue="" name="finalPrevisto" nullable="0" physicalName="finalPrevisto" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL24" populated="true" UUID="00dddb85-60e0-4fcb-baf6-86a7d7ad93d3" autoIncrement="false" autoIncrementSequenceName="Projetos_dataConclusao_seq" defaultValue="" name="dataConclusao" nullable="0" physicalName="dataConclusao" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB183" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB182" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB184" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX25" populated="true" UUID="1d1499eb-16b0-4adb-8023-ea68b232cf2a" clustered="false" name="Projetos_pk" physicalName="Projetos_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC26" populated="true" UUID="84dbbea4-8a62-4b08-bacc-69d424f72b1f" ascendingOrDescending="UNSPECIFIED" column-ref="COL19" name="codigoProjeto" physicalName="codigoProjeto" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB27" populated="true" UUID="8c9e10c4-0c54-40df-af2d-26b825b189fe" name="Participacao" objectType="TABLE" physicalName="Participacao" >
+   <remarks></remarks>
+   <folder id="FOLTAB271" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL28" populated="true" UUID="4da2e995-c803-4f86-99b7-bdb6329718d1" autoIncrement="false" autoIncrementSequenceName="Colaborador_CPF_seq" defaultValue="" name="cpf" nullable="0" physicalName="cpf" precision="11" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL29" populated="true" UUID="f1d82d52-cec6-4ead-b9e5-24b8722a1ed8" autoIncrement="false" autoIncrementSequenceName="Departamento_Codigo_departamento_seq" defaultValue="" name="codigoDepartamento" nullable="0" physicalName="codigoDepartamento" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL30" populated="true" UUID="a5087e2b-a97b-4124-b4d7-a61d1d5ece9c" autoIncrement="false" autoIncrementSequenceName="Projetos_codigoProjeto_seq" defaultValue="" name="codigoProjeto" nullable="0" physicalName="codigoProjeto" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL31" populated="true" UUID="5af5f995-2ea2-4de5-a909-f5705c45401f" autoIncrement="false" autoIncrementSequenceName="Participacao_dataPagamento_seq" defaultValue="" name="dataPagamento" nullable="0" physicalName="dataPagamento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL32" populated="true" UUID="7fb7f764-150f-4c92-928d-48af20fc975d" autoIncrement="false" autoIncrementSequenceName="Participacao_horasDedicadas_seq" defaultValue="" name="horasDedicadas" nullable="0" physicalName="horasDedicadas" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB273" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB272" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB274" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX33" populated="true" UUID="55ccc286-ce6a-43ff-9114-057a03b40fa7" clustered="false" name="Participacao_pk" physicalName="Participacao_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC34" populated="true" UUID="2a97b282-360f-4bbb-b8ac-052a0ba8c4b6" ascendingOrDescending="UNSPECIFIED" column-ref="COL28" name="cpf" physicalName="cpf" />
+     <index-column id="IDC35" populated="true" UUID="75f84d4c-f105-4f95-9753-a52403200e38" ascendingOrDescending="UNSPECIFIED" column-ref="COL29" name="codigoDepartamento" physicalName="codigoDepartamento" />
+     <index-column id="IDC36" populated="true" UUID="857f58fd-78b7-425c-b681-f5fb8193407e" ascendingOrDescending="UNSPECIFIED" column-ref="COL30" name="codigoProjeto" physicalName="codigoProjeto" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB37" populated="true" UUID="7629f51b-2210-4c07-a3aa-f0a23f6485d0" name="Entrega" objectType="TABLE" physicalName="Entrega" >
+   <remarks></remarks>
+   <folder id="FOLTAB371" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL38" populated="true" UUID="3ed58e15-ab1a-4f7c-9272-f9716ebae0fb" autoIncrement="false" autoIncrementSequenceName="Entrega_codigoEntrega_seq" defaultValue="" name="codigoEntrega" nullable="0" physicalName="codigoEntrega" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL39" populated="true" UUID="ef105fe7-be97-45b3-884f-516c19f6c781" autoIncrement="false" autoIncrementSequenceName="Colaborador_CPF_seq" defaultValue="" name="cpf" nullable="0" physicalName="cpf" precision="11" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL40" populated="true" UUID="5732ce05-5083-4a99-9952-4f55aceac4f2" autoIncrement="false" autoIncrementSequenceName="Departamento_Codigo_departamento_seq" defaultValue="" name="codigoDepartamento" nullable="0" physicalName="codigoDepartamento" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL41" populated="true" UUID="8f95fb67-f3dc-4153-bbe4-eea84c1363ec" autoIncrement="false" autoIncrementSequenceName="Projetos_codigoProjeto_seq" defaultValue="" name="codigoProjeto" nullable="0" physicalName="codigoProjeto" precision="0" primaryKeySeq="3" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL42" populated="true" UUID="5ccc3842-997c-4150-8475-8bcf236def2a" autoIncrement="false" autoIncrementSequenceName="Entrega_descricao_seq" defaultValue="" name="descricao" nullable="0" physicalName="descricao" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL43" populated="true" UUID="766b0145-ae16-4bdc-b147-afcfef8cc87e" autoIncrement="false" autoIncrementSequenceName="Entrega_dataEntrega_seq" defaultValue="" name="dataEntrega" nullable="0" physicalName="dataEntrega" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL44" populated="true" UUID="135fdebb-fd78-4855-b346-c658e1a99542" autoIncrement="false" autoIncrementSequenceName="Entrega_observacoes_seq" defaultValue="" name="observacoes" nullable="1" physicalName="observacoes" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB373" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB372" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB374" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX45" populated="true" UUID="24b8b06f-9c94-44c1-b2e6-f19b0ceae05f" clustered="false" name="Entrega_pk" physicalName="Entrega_pk" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC46" populated="true" UUID="5a3cc37f-6655-4a2a-afdb-dbfb6f466a6f" ascendingOrDescending="UNSPECIFIED" column-ref="COL38" name="codigoEntrega" physicalName="codigoEntrega" />
+     <index-column id="IDC47" populated="true" UUID="920f74bb-4144-404f-b583-210f068f7752" ascendingOrDescending="UNSPECIFIED" column-ref="COL39" name="cpf" physicalName="cpf" />
+     <index-column id="IDC48" populated="true" UUID="da1a7cea-a250-4a51-8630-41f756e9bff7" ascendingOrDescending="UNSPECIFIED" column-ref="COL40" name="codigoDepartamento" physicalName="codigoDepartamento" />
+     <index-column id="IDC49" populated="true" UUID="9fc20c92-8ef5-4348-8e9a-a9631a5d968b" ascendingOrDescending="UNSPECIFIED" column-ref="COL41" name="codigoProjeto" physicalName="codigoProjeto" />
+    </index>
+   </folder>
+  </table>
+  <relationships>
+   <relationship id="REL50" populated="true" UUID="0049bbf5-f2bd-44fc-b724-bb17bd6d76c2" deferrability="7" deleteRule="3" fk-table-ref="TAB7" fkCardinality="7" identifying="true" name="Departamento_Colaborador_fk" physicalName="Departamento_Colaborador_fk" pk-table-ref="TAB1" pkCardinality="3" updateRule="3" >
+    <column-mapping id="CMP51" populated="true" UUID="a350935d-4d1e-459b-b817-47211df372ba" fk-column-ref="COL9" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL52" populated="true" UUID="96ad4cfc-6695-4a48-95bf-79674331f587" deferrability="7" deleteRule="3" fk-table-ref="TAB27" fkCardinality="7" identifying="true" name="Colaborador_Participacao_fk" physicalName="Colaborador_Participacao_fk" pk-table-ref="TAB7" pkCardinality="7" updateRule="3" >
+    <column-mapping id="CMP53" populated="true" UUID="fe2f0f79-38d7-49d8-a9fa-0ec51b23fd70" fk-column-ref="COL29" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL9" />
+    <column-mapping id="CMP54" populated="true" UUID="75419798-4325-4015-8537-2ed14f2192bd" fk-column-ref="COL28" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL8" />
+   </relationship>
+   <relationship id="REL55" populated="true" UUID="a9c95b98-027e-4942-be4c-dc4d87a3b090" deferrability="7" deleteRule="3" fk-table-ref="TAB7" fkCardinality="7" identifying="false" name="Colaborador_Colaborador_fk" physicalName="Colaborador_Colaborador_fk" pk-table-ref="TAB7" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP56" populated="true" UUID="2fe38ad3-7738-4ed3-81c9-5436652f9b14" fk-column-ref="COL14" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL9" />
+    <column-mapping id="CMP57" populated="true" UUID="117d16e9-ccc5-46d7-8864-208b54161d14" fk-column-ref="COL13" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL8" />
+   </relationship>
+   <relationship id="REL58" populated="true" UUID="bf08af43-8f21-49f0-9bc9-533a4b165c64" deferrability="7" deleteRule="3" fk-table-ref="TAB27" fkCardinality="7" identifying="true" name="Projetos_Participacao_fk" physicalName="Projetos_Participacao_fk" pk-table-ref="TAB18" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP59" populated="true" UUID="e7f627b6-b76a-4339-9a71-2fa6fc87c139" fk-column-ref="COL30" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL19" />
+   </relationship>
+   <relationship id="REL60" populated="true" UUID="b1d8ef73-a9b1-4c55-9b86-0c8ac773f7b0" deferrability="7" deleteRule="3" fk-table-ref="TAB37" fkCardinality="7" identifying="true" name="Participacao_Entrega_fk" physicalName="Participacao_Entrega_fk" pk-table-ref="TAB27" pkCardinality="2" updateRule="3" >
+    <column-mapping id="CMP61" populated="true" UUID="e5b60540-fc65-4bf0-8da5-496d1ff98f16" fk-column-ref="COL39" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL28" />
+    <column-mapping id="CMP62" populated="true" UUID="c468e76d-a709-4da3-b870-76d9c0849a6d" fk-column-ref="COL40" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL29" />
+    <column-mapping id="CMP63" populated="true" UUID="00d19f69-a53e-4a22-b950-0aa345cde689" fk-column-ref="COL41" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL30" />
+   </relationship>
+  </relationships>
+ </target-database>
+ <ddl-generator type="ca.sqlpower.architect.ddl.GenericDDLGenerator" allow-connection="true"> </ddl-generator>
+ <liquibase-settings useSeparateChangeSets="false" generateId="false" idStart="1"/>
+ <create-kettle-job-settings filePath="" jobName="" schemaName="" kettleJoinType="0" savingToFile="true" />
+ <play-pen zoom="1.0" viewportX="0" viewportY="0" relationship-style="rectilinear" names-displayLogicalNames="true" showPrimaryTag="true" showForeignTag="true" showAlternateTag="true" columnVisibility="ALL" relationshipLabelVisibility="true">
+  <table-pane table-ref="TAB1" x="428" y="20" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB7" x="408" y="186" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB18" x="871" y="387" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB27" x="413" y="404" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB37" x="432" y="602" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-link relationship-ref="REL50" pkConnection="0.5527156549520766" fkConnection="0.5376044568245125" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL52" pkConnection="0.33125" fkConnection="0.640625" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL55" pkConnection="0.21727019498607242" fkConnection="0.0" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="36"/>
+  <table-link relationship-ref="REL58" pkConnection="0.5275590551181102" fkConnection="0.45045045045045046" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL60" pkConnection="0.525" fkConnection="0.465625" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+ </play-pen>
+ <critic-manager>
+  <critic-grouping platformType="Generic" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PrimaryKeyCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.RelationshipMappingTypeCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.EmptyRelationshipCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericSequenceNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetDefaultOnColumnWithNoDefaultCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetNullOnNonNullableColumnCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DuplicateNameCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="DB2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DB2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="H2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.H2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="HSQLDB" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.HSQLDBUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="MySQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLCommentCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="Oracle" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OraclePhysicalNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="PostgreSQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PostgreSQLReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerUnsupportedFeaturesCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2000" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2000UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2005" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2005UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+ </critic-manager>
+ <profiles topNCount="10">
+  </profiles>
+  <olap>
+  </olap>
+  <olap-gui>
+  </olap-gui>
+</architect-project>
